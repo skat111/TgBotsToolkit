@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/messages.deleteFactCheck",
   "final_url": "https://core.telegram.org/method/messages.deleteFactCheck",
   "title": "messages.deleteFactCheck",
-  "fetched_at": "2026-11-28T11:52:56Z",
+  "fetched_at": "2026-11-29T12:02:07Z",
   "sha256": "c8dd68eaaa34070b79387868556a8c8efa6c867bfca2ee91caf75929d6cab1cc",
   "bytes": 19724,
   "content_type": "text/html; charset=utf-8",

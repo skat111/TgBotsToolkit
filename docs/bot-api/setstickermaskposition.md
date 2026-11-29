@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#setstickermaskposition
-Snapshot: 2026-11-28T11:51:36Z
+Snapshot: 2026-11-29T12:00:08Z
 
 #### setStickerMaskPosition
 
