@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#profile-accent-colors
-Snapshot: 2026-11-30T13:47:18Z
+Snapshot: 2026-12-01T21:12:25Z
 
 #### Profile accent colors
 
