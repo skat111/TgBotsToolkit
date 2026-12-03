@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#sending-files
-Snapshot: 2026-12-01T21:12:25Z
+Snapshot: 2026-12-03T02:24:39Z
 
 #### Sending files
 

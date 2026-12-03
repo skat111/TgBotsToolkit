@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#getforumtopiciconstickers
-Snapshot: 2026-12-01T21:12:25Z
+Snapshot: 2026-12-03T02:24:39Z
 
 #### getForumTopicIconStickers
 
