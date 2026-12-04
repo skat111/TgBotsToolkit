@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#ephemeral-messages-and-commands
-Snapshot: 2026-12-03T02:24:39Z
+Snapshot: 2026-12-04T04:22:39Z
 
 #### Ephemeral Messages and Commands
 

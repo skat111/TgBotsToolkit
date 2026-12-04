@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#determining-list-of-commands
-Snapshot: 2026-12-03T02:24:39Z
+Snapshot: 2026-12-04T04:22:39Z
 
 #### Determining list of commands
 

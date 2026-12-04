@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/phone.requestCall",
   "final_url": "https://core.telegram.org/method/phone.requestCall",
   "title": "phone.requestCall",
-  "fetched_at": "2026-12-03T02:26:24Z",
+  "fetched_at": "2026-12-04T04:23:52Z",
   "sha256": "8a7efca2de9f2054657aae8bea16906d532e5ddefc5def5ed1b34653eed71b98",
   "bytes": 18609,
   "content_type": "text/html; charset=utf-8",

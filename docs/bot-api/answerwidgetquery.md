@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#answerwidgetquery
-Snapshot: 2026-12-03T02:24:39Z
+Snapshot: 2026-12-04T04:22:39Z
 
 #### answerWidgetQuery
 
