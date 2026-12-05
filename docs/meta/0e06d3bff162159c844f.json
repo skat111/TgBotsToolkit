@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/messages.setChatAvailableReactions",
   "final_url": "https://core.telegram.org/method/messages.setChatAvailableReactions",
   "title": "messages.setChatAvailableReactions",
-  "fetched_at": "2026-12-04T04:23:48Z",
+  "fetched_at": "2026-12-05T12:03:36Z",
   "sha256": "1b4cda0d5008f9d8e25c20aa7921546d88dff71e7a5f7cb8a44cef95f9d3b50d",
   "bytes": 23076,
   "content_type": "text/html; charset=utf-8",
