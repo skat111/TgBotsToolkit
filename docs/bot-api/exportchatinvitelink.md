@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#exportchatinvitelink
-Snapshot: 2026-12-05T12:01:54Z
+Snapshot: 2026-12-06T11:59:43Z
 
 #### exportChatInviteLink
 

@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#richtextcashtag
-Snapshot: 2026-12-05T12:01:54Z
+Snapshot: 2026-12-06T11:59:43Z
 
 #### RichTextCashtag
 
