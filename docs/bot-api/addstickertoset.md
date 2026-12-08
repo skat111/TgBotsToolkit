@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#addstickertoset
-Snapshot: 2026-12-07T13:34:34Z
+Snapshot: 2026-12-08T14:31:20Z
 
 #### addStickerToSet
 
