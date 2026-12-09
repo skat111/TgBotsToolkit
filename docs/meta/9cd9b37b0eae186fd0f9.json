@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/mtproto/TL-tl",
   "final_url": "https://core.telegram.org/mtproto/TL-tl",
   "title": "﻿TL schema for serialization of TL schemas",
-  "fetched_at": "2026-12-08T14:33:37Z",
+  "fetched_at": "2026-12-09T16:53:06Z",
   "sha256": "54011201cf196166b3350a11c1bdecfef9890a2e56c150c09add24e47471af2a",
   "bytes": 22205,
   "content_type": "text/html; charset=utf-8",

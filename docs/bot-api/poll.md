@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#poll
-Snapshot: 2026-12-08T14:31:20Z
+Snapshot: 2026-12-09T16:50:49Z
 
 #### Poll
 
