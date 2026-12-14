@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#sendvideo
-Snapshot: 2026-12-09T16:50:49Z
+Snapshot: 2026-12-14T19:24:39Z
 
 #### sendVideo
 
