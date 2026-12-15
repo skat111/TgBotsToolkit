@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#setbusinessaccountusername
-Snapshot: 2026-12-14T19:24:39Z
+Snapshot: 2026-12-15T23:13:51Z
 
 #### setBusinessAccountUsername
 
