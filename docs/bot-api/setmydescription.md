@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#setmydescription
-Snapshot: 2026-12-15T23:13:51Z
+Snapshot: 2026-12-16T14:28:42Z
 
 #### setMyDescription
 
