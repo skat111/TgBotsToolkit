@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#forumtopicclosed
-Snapshot: 2026-12-16T14:28:42Z
+Snapshot: 2026-12-17T09:56:20Z
 
 #### ForumTopicClosed
 
