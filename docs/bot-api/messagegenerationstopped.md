@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#messagegenerationstopped
-Snapshot: 2026-12-17T09:56:20Z
+Snapshot: 2026-12-18T09:40:57Z
 
 #### MessageGenerationStopped
 
