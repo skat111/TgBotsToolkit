@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#do-i-need-a-local-bot-api-server
-Snapshot: 2026-12-19T09:17:18Z
+Snapshot: 2026-12-20T09:27:33Z
 
 #### Do I need a Local Bot API Server
 
