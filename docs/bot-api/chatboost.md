@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#chatboost
-Snapshot: 2026-12-20T09:27:33Z
+Snapshot: 2026-12-21T10:41:13Z
 
 #### ChatBoost
 
