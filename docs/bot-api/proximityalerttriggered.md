@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#proximityalerttriggered
-Snapshot: 2026-12-21T10:41:13Z
+Snapshot: 2026-12-22T10:19:39Z
 
 #### ProximityAlertTriggered
 
