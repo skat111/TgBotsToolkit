@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#inlinequeryresultcachedmpeg4gif
-Snapshot: 2026-12-22T10:19:39Z
+Snapshot: 2026-12-23T10:10:26Z
 
 #### InlineQueryResultCachedMpeg4Gif
 

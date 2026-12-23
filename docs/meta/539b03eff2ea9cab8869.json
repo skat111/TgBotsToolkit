@@ -1,23 +1,17 @@
 {
   "url": "https://core.telegram.org/constructor/inputPasskeyCredentialFirebasePNV",
   "final_url": "https://core.telegram.org/constructor/inputPasskeyCredentialFirebasePNV",
-  "title": "inputPasskeyCredentialFirebasePNV",
-  "fetched_at": "2026-12-22T10:20:12Z",
-  "sha256": "451b38769307b6e4e2ea5ccd7283cf4ac59e1e05ab751714ee43ac70d5f1d6d3",
-  "bytes": 8117,
+  "title": "Page not found",
+  "fetched_at": "2026-12-23T10:11:08Z",
+  "sha256": "1380f43fc692855edcea79ff5fffc1dde3baa6502194334d3e47215fe8128ab3",
+  "bytes": 4959,
   "content_type": "text/html; charset=utf-8",
   "raw": "docs/raw/539b03eff2ea9cab8869.html",
   "markdown": "docs/pages/539b03eff2ea9cab8869.md",
   "links": [
     "https://core.telegram.org/",
     "https://core.telegram.org/api",
-    "https://core.telegram.org/api/auth",
-    "https://core.telegram.org/api/passkeys",
-    "https://core.telegram.org/constructor/inputPasskeyCredentialFirebasePNV",
-    "https://core.telegram.org/constructor/inputPasskeyCredentialPublicKey",
     "https://core.telegram.org/mtproto",
-    "https://core.telegram.org/schema",
-    "https://core.telegram.org/type/InputPasskeyCredential",
-    "https://core.telegram.org/type/string"
+    "https://core.telegram.org/schema"
   ]
 }

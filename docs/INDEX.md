@@ -768,7 +768,7 @@ Reachable query-free links on core.telegram.org, plus telegra.ph/api. Common ass
 - [inputNotifyForumTopic](pages/1e358b6308373bbc6e12.md) — https://core.telegram.org/constructor/inputNotifyForumTopic
 - [inputNotifyPeer](pages/42ba0effed2d24726984.md) — https://core.telegram.org/constructor/inputNotifyPeer
 - [inputNotifyUsers](pages/194b6b446d7bae8afab0.md) — https://core.telegram.org/constructor/inputNotifyUsers
-- [inputPasskeyCredentialFirebasePNV](pages/539b03eff2ea9cab8869.md) — https://core.telegram.org/constructor/inputPasskeyCredentialFirebasePNV
+- [Page not found](pages/539b03eff2ea9cab8869.md) — https://core.telegram.org/constructor/inputPasskeyCredentialFirebasePNV
 - [inputPasskeyCredentialPublicKey](pages/be60c4ddedef09eab1f9.md) — https://core.telegram.org/constructor/inputPasskeyCredentialPublicKey
 - [inputPasskeyResponseLogin](pages/908a68e74c9a1d38c51c.md) — https://core.telegram.org/constructor/inputPasskeyResponseLogin
 - [inputPasskeyResponseRegister](pages/5d69a21e3f155060ffbf.md) — https://core.telegram.org/constructor/inputPasskeyResponseRegister
