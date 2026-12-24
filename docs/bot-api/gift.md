@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#gift
-Snapshot: 2026-12-23T10:10:26Z
+Snapshot: 2026-12-24T10:28:09Z
 
 #### Gift
 
