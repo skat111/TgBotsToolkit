@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#inputsharedwidgetmessagecontent
-Snapshot: 2026-12-24T10:28:09Z
+Snapshot: 2026-12-25T10:39:37Z
 
 #### InputSharedWidgetMessageContent
 
