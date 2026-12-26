@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#making-requests-when-getting-updates
-Snapshot: 2026-12-25T10:39:37Z
+Snapshot: 2026-12-26T10:06:17Z
 
 #### Making requests when getting updates
 
