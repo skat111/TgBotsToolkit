@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#backgroundfillfreeformgradient
-Snapshot: 2026-12-26T10:06:17Z
+Snapshot: 2026-12-27T10:22:28Z
 
 #### BackgroundFillFreeformGradient
 

@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/phone.deleteConferenceCallParticipants",
   "final_url": "https://core.telegram.org/method/phone.deleteConferenceCallParticipants",
   "title": "phone.deleteConferenceCallParticipants",
-  "fetched_at": "2026-12-26T10:07:54Z",
+  "fetched_at": "2026-12-27T10:23:50Z",
   "sha256": "b886f5de0bc3fdc49eadcf1525e83924f9b8a7c52efbf040c50ec55dc9897d50",
   "bytes": 20816,
   "content_type": "text/html; charset=utf-8",
