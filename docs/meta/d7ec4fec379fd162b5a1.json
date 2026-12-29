@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/payments.getCraftStarGifts",
   "final_url": "https://core.telegram.org/method/payments.getCraftStarGifts",
   "title": "payments.getCraftStarGifts",
-  "fetched_at": "2026-12-28T11:39:56Z",
+  "fetched_at": "2026-12-29T11:07:32Z",
   "sha256": "6e2f33675696268da44f7bf54bd00204538d4dee53fdb02e523d9e2d3fdd3b7b",
   "bytes": 17867,
   "content_type": "text/html; charset=utf-8",
