@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#rich-message-formatting-options
-Snapshot: 2026-12-29T11:05:55Z
+Snapshot: 2026-12-30T10:49:31Z
 
 #### Rich Message Formatting Options
 
