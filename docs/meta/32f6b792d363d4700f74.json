@@ -2,7 +2,7 @@
   "url": "https://core.telegram.org/method/help.getDeepLinkInfo",
   "final_url": "https://core.telegram.org/method/help.getDeepLinkInfo",
   "title": "help.getDeepLinkInfo",
-  "fetched_at": "2026-12-30T10:51:10Z",
+  "fetched_at": "2026-12-31T11:04:23Z",
   "sha256": "d4790cf0821abfd22a190b16687d6413068e859281a8876534b6744034a4a168",
   "bytes": 16196,
   "content_type": "text/html; charset=utf-8",

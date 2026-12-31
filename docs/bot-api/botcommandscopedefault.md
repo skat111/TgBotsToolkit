@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#botcommandscopedefault
-Snapshot: 2026-12-30T10:49:31Z
+Snapshot: 2026-12-31T11:02:46Z
 
 #### BotCommandScopeDefault
 
