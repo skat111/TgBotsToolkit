@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#november-9-2026
-Snapshot: 2026-12-31T11:02:46Z
+Snapshot: 2027-01-01T11:11:15Z
 
 #### November 9, 2026
 
