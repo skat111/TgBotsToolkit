@@ -1,5 +1,5 @@
 Source: https://core.telegram.org/bots/api#inline-mode-objects
-Snapshot: 2027-01-01T11:11:15Z
+Snapshot: 2027-01-02T10:28:08Z
 
 #### Inline mode objects
 
